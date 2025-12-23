@@ -1,0 +1,87 @@
+body{
+    background: linear-gradient(to bottom,rgb(75, 75, 207),rgb(67, 22, 139));
+    font-family: sans-serif;
+    
+}
+.container{
+    
+    display: flex;
+    justify-content: center;
+    align-items: cente;
+}
+.body{
+    height: auto;
+    width: 100%;
+    background-color: #fff;
+    border-radius: 13px;
+    overflow: hidden;
+}
+.body h1 {
+      margin-left: 13px;
+    color: rgb(71, 15, 136);
+}
+.ettask{
+ padding: 20;
+ margin: 2% 2% 2% 2%;
+ outline: none;
+font-family: sans-serif;
+color: rgb(44, 3, 71);
+border-radius: 13px;
+border-color: rgb(76, 4, 143);
+font-size: 14;
+font-weight: bold;
+width: 70%;
+}
+.submit{
+    background: linear-gradient(to bottom,rgb(75, 75, 207),rgb(67, 22, 139));
+    padding: 12px;
+    color: white;
+    font-family: sans-serif;
+    border-radius: 15px;
+    border: none;
+    outline: none;
+    margin-left: 3%;
+    width: 20%;
+    font-size: auto;
+    overflow-x: hidden;
+    font-weight: bold;
+}
+#check{
+   background: rgb(17, 65, 17);
+}
+.lists p{
+  width: 80%;  
+  font-weight: 590;
+  color:  purple;
+  font-family: sans-serif;
+  text-decoration-thickness: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+.lists button{
+width: 20%;
+height: 3pc;
+width: 3pc;
+background: linear-gradient(to bottom,rgb(158, 46, 46),rgb(67, 22, 139));
+border: none;
+border-radius: 16px;
+color: white;
+font-weight: bold;
+font-family: sans-serif;
+
+}
+.lists .compbtn{
+ width: 4pc;
+ margin-right: 8px;
+ margin-left: 4px;
+}
+
+ul{
+list-style: decimal;
+
+}
+
+.task{
+    display: flex;
+     align-items: center;
+}
